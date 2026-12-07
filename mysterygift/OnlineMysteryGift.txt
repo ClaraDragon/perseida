@@ -131,6 +131,7 @@ gifts.push(MysteryGiftCard.new(
     @pokemon.calcStats
     showHidePokemon rescue nil
     Kernel.pbAddPokemon(@pokemon,nil,true,false)
+end
     showHidePokemon(false) rescue nil
   })
 end
