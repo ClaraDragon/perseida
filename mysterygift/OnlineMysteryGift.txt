@@ -17,7 +17,7 @@ gifts.push(MysteryGiftCard.new(
 })
 
 # --- Jirachi de Año Nuevo ---
-if (m == 12 && d >= 25) || (m == 1 && d <= 10)
+if (m == 12 && d >= 24) || (m == 1 && d <= 10)
   gifts.push(MysteryGiftCard.new(
     :RegaloJirachiNEWYEAR,
     _INTL("Jirachi de año nuevo"),
