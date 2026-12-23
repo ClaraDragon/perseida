@@ -20,9 +20,9 @@ gifts.push(MysteryGiftCard.new(
 if (m == 12 && d >= 24) || (m == 1 && d <= 10)
   gifts.push(MysteryGiftCard.new(
     :RegaloJirachiNEWYEAR,
-    _INTL("Jirachi de año nuevo"),
+    _INTL("Jirachi festivo"),
     PBSpecies::JIRACHI,
-    _INTL("Un Jirachi especial de año nuevo. ¡Conoce Cometa Draco!")
+    _INTL("Un Jirachi especial. ¡Conoce Cometa Draco!")
   ) {
     @pokemon = PokeBattle_Pokemon.new(:JIRACHI, 5, $Trainer)
     @pokemon.giveRibbon(PBRibbons::CLASSIC)
